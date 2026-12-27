@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-HK">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CantoWhisper · 使用指南及支援 / Support</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f8f7;color:#142e32;font:17px/1.75 system-ui,sans-serif}main{max-width:48rem;margin:auto;padding:3rem min(6%,3rem)}header{background:#0b3035;color:#f5fffc;border-radius:20px;padding:clamp(20px,5vw,44px)}header b{color:#70edc2;letter-spacing:.1em;font-size:.84rem}h1{font-size:clamp(28px,7vw,50px);letter-spacing:-.04em;line-height:1.1;margin:.6em 0}h2{line-height:1.35;margin-top:1.6em}h3{font-size:1.1em;margin:1.5em 0 0}p{margin:.55em 0}a{color:#036259;text-underline-offset:3px}nav,footer{display:flex;gap:1rem;flex-wrap:wrap;padding:1.2rem 0}section,footer{border-top:1px solid #bdcfcc;margin-top:1.5rem}code{overflow-wrap:anywhere;font-size:.9em}strong{color:#036259}
+</style>
+<main>
+<header><b>KINFX　/　字幕工作室</b><h1>CantoWhisper</h1><p>由廣東話錄音到雙語字幕。在裝置上轉錄，逐句聽返、查粵拼，再匯出畀剪接軟件。</p></header>
+<nav><a href="#help">使用指南</a><a href="#contact">聯絡支援</a><a href="#en">English</a><a href="privacy/">私隱政策</a></nav>
+<h2 id="help">開始第一個字幕專案</h2>
+<p>選擇音訊或影片，再揀語言及模型。首次使用要連線下載模型和分詞資料。下載完成後，可以在本機轉錄。已有 SRT 或 WebVTT 字幕，可以直接匯入副本開始校對。</p>
+<h3>同音字點揀？</h3>
+<p>例如「我哋間公私請緊人」，可以用粵拼覆核比較「公私」同「公司」。睇埋前後句、聽返錄音，再決定是否採用。建議有機會出錯，亦可保留原字。</p>
+<h3>點樣沿用上集嘅字幕風格？</h3>
+<p>在字幕工作室匯入已校對的舊字幕，檢查分句長度及時間統計。套用前先預覽，訪問、旁白等不同節目可以分開處理。請保留原始字幕檔。</p>
+<h3>遇到下載、播放或時間軸問題？</h3>
+<p>檢查可用空間及網絡，確認能連接 Hugging Face。若影片未能開啟，請試用 MP4、MOV 或 WAV。只有字幕檔時，請配對相應媒體以便聽回原聲和查看波形。Apple 翻譯可能需要另外下載語言包。</p>
+<h3>Mac 自動化</h3>
+<p>在 CantoWhisper 選單打開「CLI / MCP 自動化」，複製指令或 MCP 設定。使用 <code>--cli tools</code> 查看工具。批次轉錄前，先在 App 下載模型，將媒體複製到 Inbox。只連接可信任的用戶端。</p>
+<section id="contact"><h2>聯絡支援 / Contact support</h2>
+<strong><a href="mailto:kinfxhk+privacy@gmail.com">kinfxhk+privacy@gmail.com</a></strong>
+<p>請提供 App 及系統版本、重現步驟與錯誤訊息。請遮去私人資料，毋須傳送影片、音訊或字幕。</p>
+<p lang="en">Include the app and OS versions, steps to reproduce and any error message. Please redact personal information and omit media and subtitles.</p></section>
+<section id="en" lang="en"><h2>Quick start and support</h2>
+<p>Choose a recording, language and model. The first download needs an internet connection and enough free space. Transcription runs on your device. You can also import SRT or WebVTT subtitles. Attach the corresponding media for playback and waveform editing.</p>
+<p>Check Cantonese homophones with Jyutping, the surrounding dialogue and the original audio before accepting a suggestion. Preview timing and line length preferences from previous episodes before applying them to a copy.</p>
+<p>For download problems, check storage and connectivity to Hugging Face. Try MP4, MOV or WAV if a file will not open. Apple Translation may require additional language packs.</p>
+<p>On Mac, open CLI / MCP in the CantoWhisper menu. Copy the command or client configuration, run <code>--cli tools</code> to see available tools, and place media in Inbox. Use trusted clients only.</p></section>
+<footer><a href="privacy/">私隱政策 / Privacy Policy</a><a href="#contact">聯絡我們 / Contact</a></footer>
+</main></html>
